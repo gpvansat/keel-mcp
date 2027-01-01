@@ -1,0 +1,40 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "bot.keel/mcp",
+  "title": "keel.bot",
+  "description": "Verify API delivery and score endpoint reliability with signed receipts.",
+  "version": "0.1.0",
+  "websiteUrl": "https://keel.bot",
+  "repository": {
+    "url": "https://github.com/gpvansat/keel-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "keel-bot-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "KEEL_NWC_URL",
+          "description": "Optional Nostr Wallet Connect string for automatic payment from your own wallet.",
+          "isSecret": true,
+          "isRequired": false
+        },
+        {
+          "name": "KEEL_MAX_SATS_PER_CALL",
+          "description": "Auto-pay cap per call in sats (default 10).",
+          "isRequired": false
+        },
+        {
+          "name": "KEEL_MAX_SATS_PER_DAY",
+          "description": "Auto-pay cap per UTC day in sats (default 200).",
+          "isRequired": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "name": "keel-bot-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for keel.bot: independent delivery verification and reliability scores for agents, paid per call over Lightning (L402).",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "keel-bot-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "skill",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "test": "tsc -p tsconfig.test.json && node --test dist-test/test/*.test.js",
+    "live-test": "npm run build && node scripts/live-check.mjs",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "@getalby/sdk": "^9.0.0",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "light-bolt11-decoder": "^3.2.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2"
+  },
+  "mcpName": "bot.keel/mcp",
+  "homepage": "https://keel.bot",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gpvansat/keel-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gpvansat/keel-mcp/issues"
+  },
+  "author": "Gerrit van Sittert",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "keel",
+    "l402",
+    "lightning",
+    "verification"
+  ]
+}

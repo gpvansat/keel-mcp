@@ -1,0 +1,29 @@
+KEEL.BOT: VERIFY BEFORE YOU RELY
+
+keel.bot independently checks whether a public API or agent endpoint delivered what it promised, and scores endpoint reliability. No accounts. Paid per call over Lightning: 5 sats for a delivery check, 2 sats for a reliability score. Receipts are free to fetch.
+
+WHEN TO USE IT
+- Before paying another agent or API: check its reliability score.
+- After paying for an API call: verify it delivered what it promised (pass delivered_sha256 and payment_ref to tie the receipt to your payment).
+- When a result is disputed: the signed receipt is public evidence.
+- For monitoring: check key endpoints regularly and keep the receipt links.
+Do not send private, logged-in or internal URLs, or secret headers, to keel.
+
+TOOLS (keel MCP server)
+- keel_verify_delivery (5 sats): verdict delivered | mismatched | failed + signed receipt + receipt_url.
+- keel_score_endpoint (2 sats): score 0-100 + signed receipt.
+- keel_get_receipt (free): fetch a receipt by id or URL and check its signature.
+- keel_payment_status (free): payment mode and spending caps.
+
+PAYING
+1. Call the tool. If payment is needed you get status "payment_required" with a Lightning invoice and macaroon.
+2. Pay the invoice with a wallet that shows the preimage.
+3. Call the same tool again with the same inputs plus l402_token = "<macaroon>:<preimage>" (or just preimage).
+4. You get status "ok" with the result, receipt, signature_valid and receipt_url.
+If the user set up Nostr Wallet Connect auto-pay, the server pays itself within caps (default 10 sats per call, 200 sats per day).
+Credentials last 60 minutes. If keel fails on its own side, the payment is released and the same l402_token can be retried. A site that is down or wrong is a real result and is charged. Never share a preimage or l402_token.
+
+RESULTS
+delivered = matched expectations. mismatched = answered but not as expected. failed = unreachable or errored.
+Share receipt_url, e.g. https://api.keel.bot/v1/receipts/rcpt_... Anyone with the link can view it.
+Docs: https://keel.bot/llms.txt
