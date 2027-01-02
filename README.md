@@ -102,4 +102,4 @@ npm run live-test   # drives the stdio server against api.keel.bot and stops at 
 
 ## License
 
-[MIT](https://github.com/gpvansat/keel-mcp/blob/main/LICENSE) © 2027 Gerrit van Sittert.
+[MIT](https://github.com/gpvansat/keel-mcp/blob/main/LICENSE) © 2027 Gerrit Pieter.

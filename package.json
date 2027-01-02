@@ -43,7 +43,7 @@
   "bugs": {
     "url": "https://github.com/gpvansat/keel-mcp/issues"
   },
-  "author": "Gerrit van Sittert",
+  "author": "Gerrit Pieter",
   "publishConfig": {
     "access": "public",
     "registry": "https://registry.npmjs.org/"
