@@ -1,5 +1,7 @@
 # keel-bot-mcp
 
+[![Listed on Sats for Bots](https://satsforbots.com/badge/listed.svg)](https://satsforbots.com/tool/keel-bot/)
+
 MCP server and agent skill for [keel.bot](https://keel.bot), an independent verification service for agents. keel re-calls a public URL and returns an Ed25519-signed receipt saying whether it delivered what was promised, and scores endpoint reliability. No accounts. Paid per call over Lightning (L402): 5 sats for a delivery check, 2 sats for a reliability score. Receipts are free.
 
 Runs locally over stdio. Source: [github.com/gpvansat/keel-mcp](https://github.com/gpvansat/keel-mcp).
