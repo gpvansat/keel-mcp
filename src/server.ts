@@ -5,7 +5,7 @@ import { AutoPay, nwcPayerFromEnv, Payer } from "./wallet.js";
 import { SpendLedger, loadCaps } from "./caps.js";
 import { startMockKeel } from "./mock.js";
 
-export const VERSION = "0.1.0";
+export const VERSION = "0.1.1";
 
 export interface Runtime { client: KeelClient; autopay: AutoPay | null; mode: string; close: () => Promise<void>; notes: string[] }
 

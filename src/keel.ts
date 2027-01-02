@@ -36,7 +36,7 @@ export class KeelClient {
 
   private async req(method: string, path: string, init: { headers?: Record<string, string>; body?: unknown } = {}) {
     const headers: Record<string, string> = {
-      "user-agent": this.opts.userAgent ?? "keel-mcp/0.1.0",
+      "user-agent": this.opts.userAgent ?? "keel-mcp/0.1.1",
       accept: "application/json",
       ...(init.headers ?? {}),
     };

@@ -1,6 +1,6 @@
 {
   "name": "keel-bot-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "MCP server for keel.bot: independent delivery verification and reliability scores for agents, paid per call over Lightning (L402).",
   "license": "MIT",
   "type": "module",

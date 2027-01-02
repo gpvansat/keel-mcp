@@ -3,7 +3,7 @@
   "name": "bot.keel/mcp",
   "title": "keel.bot",
   "description": "Verify API delivery and score endpoint reliability with signed receipts.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "websiteUrl": "https://keel.bot",
   "repository": {
     "url": "https://github.com/gpvansat/keel-mcp",
@@ -13,7 +13,7 @@
     {
       "registryType": "npm",
       "identifier": "keel-bot-mcp",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "transport": {
         "type": "stdio"
       },
